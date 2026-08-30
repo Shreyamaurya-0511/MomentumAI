@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840381877967",
+    "project_id": "algovision-37633",
+    "storage_bucket": "algovision-37633.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840381877967:android:6b80b19f18627d185931ba",
+        "android_client_info": {
+          "package_name": "com.example.algovisionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0zgbZ3-Ofc0ms1pGbyGQs0uKVsmqwDcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
