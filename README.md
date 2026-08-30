@@ -39,8 +39,4 @@ The floating sparkle button opens a chat available throughout the app. It uses
 Firebase AI and Firebase App Check to ask Gemini for DSA explanations and
 learning help.
 
-For a public release, configure Firebase AI quotas, enable App Check, and use
-the correct production App Check providers. Do **not** add a private Gemini API
-key or Firebase service-account key to the repository.
-
 
