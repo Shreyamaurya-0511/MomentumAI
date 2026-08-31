@@ -39,4 +39,7 @@ The floating sparkle button opens a chat available throughout the app. It uses
 Firebase AI and Firebase App Check to ask Gemini for DSA explanations and
 learning help.
 
+## Live Demo
+**Try AlgoVision:** [https://algovision-37633.web.app](https://algovision-37633.web.app)
+
 
